@@ -1,0 +1,21 @@
+     body{
+            background-color:#e9edc9;
+        }
+        .lenn, .intro {
+            display: inline-block;
+            vertical-align: middle; /* aligns them vertically */
+        }
+
+        .lenn{
+            width: 100px;
+            border-radius: 50%;
+        }
+
+        .intro{
+            margin-left: 10px;
+        }
+        .button1{
+            margin-left: 30px;
+
+        }
+       

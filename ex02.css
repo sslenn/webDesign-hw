@@ -1,0 +1,13 @@
+
+        body{
+            background-color:#e9edc9;
+        }
+        .table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 8px 13px ;
+        }
+
+    
